@@ -751,10 +751,8 @@ export default function Index() {
   return (
     <div className="min-h-screen bg-[#FBF7EE] text-[#1F1A17] font-sans selection:bg-[#8B233C] selection:text-white relative">
       
-      {/* ─────────────────────────────────────────────────────────────────── */}
-      {/* NEVE NATALINA GLOBAL (FLUTUA POR TODO O SITE DURANTE A ROLAGEM)     */}
-      {/* ─────────────────────────────────────────────────────────────────── */}
-      <GlobalSnowEffect />
+      {/* NEVE NATALINA GLOBAL (DESATIVADA TEMPORARIAMENTE) */}
+      {/* <GlobalSnowEffect /> */}
 
       {/* ─────────────────────────────────────────────────────────────────── */}
       {/* 1. HEADER (ÁREA EXCLUSIVA DE CABEÇALHO & APRESENTAÇÃO INICIAL)      */}
@@ -894,49 +892,52 @@ export default function Index() {
       {/* ─────────────────────────────────────────────────────────────────── */}
 
       {/* ─────────────────────────────────────────────────────────────────── */}
-      {/* 2. HERO NATALINO — SEÇÃO INDEPENDENTE (INSPIRAÇÃO REFERÊNCIA SUBLIME) */}
+      {/* 2. HERO PRINCIPAL                                                   */}
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section 
-        id="hero-natal" 
-        aria-label="Apresentação da Coleção de Natal"
-        className="relative overflow-hidden bg-[#0a180f] min-h-[580px] sm:min-h-[640px] lg:min-h-[700px] flex items-center select-none"
+        id="hero-principal" 
+        aria-label="Apresentação da Virtual Store"
+        className="relative overflow-hidden bg-[#D8CEC4] min-h-[580px] sm:min-h-[640px] lg:min-h-[700px] flex items-center select-none"
       >
         
-        {/* FOTOGRAFIA NATALINA DE FUNDO — CLARA, ILUMINADA E EXPOSTA */}
-        <div className="absolute inset-0 z-0 pointer-events-none">
+        {/* FOTOGRAFIA PRINCIPAL DE FUNDO + EXTENSÃO DA PAREDE E MESA */}
+        <div className="absolute inset-0 z-0 pointer-events-none bg-[#D6CCC2]">
+          {/* Extensão contínua da mesa branca na base */}
+          <div className="absolute inset-x-0 bottom-0 h-[10.5%] bg-[#F3EFE8] pointer-events-none" />
+
           <img 
-            src="/hero-natal.png" 
-            alt="Coleção de Natal Virtual Store - Árvore Iluminada e Presentes Finos" 
-            className="w-full h-full object-cover object-[76%_center] sm:object-[80%_center] lg:object-[86%_center] select-none"
+            src="/hero-principal.jpg" 
+            alt="Virtual Store - Presentes Personalizados com Afeto" 
+            className="relative z-10 w-full h-full object-contain object-right scale-110 sm:scale-105 select-none"
             loading="eager"
           />
           
-          {/* Gradiente Localizado Somente Atrás do Texto (Transição Suave — A árvore, luzes e presentes na direita mantêm sua iluminação pura) */}
+          {/* Gradiente Localizado Somente Atrás do Texto */}
           <div className="absolute inset-y-0 left-0 w-full sm:w-[75%] lg:w-[58%] bg-gradient-to-r from-black/75 via-black/30 via-55% to-transparent pointer-events-none" />
 
           {/* Vinheta ultra sutil na base do hero para transição orgânica */}
           <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/40 to-transparent pointer-events-none" />
         </div>
 
-        {/* Conteúdo Principal do Hero Natalino */}
+        {/* Conteúdo Principal do Hero */}
         <div className="relative z-20 max-w-7xl mx-auto w-full py-16 sm:py-24 px-4 sm:px-8">
           <div className="max-w-xl lg:max-w-2xl flex flex-col items-start text-left space-y-3.5 sm:space-y-5">
             
-            {/* 1. Estrela Elegante + COLEÇÃO DE NATAL 2026 */}
+            {/* 1. Estrela Elegante + COLEÇÃO VIRTUAL STORE */}
             <div className="inline-flex items-center gap-2 text-[#dfc285]">
               <Star size={16} strokeWidth={1.5} className="text-[#dfc285] fill-none shrink-0" />
               <span className="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-[#dfc285] drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
-                COLEÇÃO DE NATAL 2026
+                COLEÇÃO VIRTUAL STORE
               </span>
             </div>
 
-            {/* 2. Título Principal em Tipografia Editorial de Alto Padrão (Fiel à Referência) */}
+            {/* 2. Título Principal em Tipografia Editorial de Alto Padrão */}
             <h1 className="font-serif select-none drop-shadow-[0_2px_16px_rgba(0,0,0,0.95)]">
               <span className="block text-[42px] min-[390px]:text-[48px] sm:text-[60px] md:text-[68px] lg:text-[78px] font-normal text-white tracking-tight leading-[0.95]">
-                Um Natal
+                Presentes
               </span>
               <span className="block text-[42px] min-[390px]:text-[48px] sm:text-[60px] md:text-[68px] lg:text-[78px] font-normal italic text-[#dfc285] tracking-tight leading-[0.95] mt-1 sm:mt-2">
-                feito com amor.
+                feitos com amor.
               </span>
             </h1>
 
@@ -1211,8 +1212,9 @@ export default function Index() {
         )}
 
         {/* ─────────────────────────────────────────────────────────────────── */}
-        {/* 4. COLEÇÃO DE NATAL (INSPIRAÇÃO REFERÊNCIA SUBLIME DA BOUTIQUE)    */}
+        {/* 4. COLEÇÃO DE NATAL (DESATIVADA TEMPORARIAMENTE)                    */}
         {/* ─────────────────────────────────────────────────────────────────── */}
+        {false && (
         <section 
           id="especial-natal" 
           aria-label="Coleção de Natal"
@@ -1346,6 +1348,7 @@ export default function Index() {
 
           </div>
         </section>
+        )}
 
         {/* ─────────────────────────────────────────────────────────────────── */}
         {/* 5. CATÁLOGO COMPLETO POR CATEGORIAS (FUNDO BEGE SUAVE)             */}
@@ -1502,7 +1505,7 @@ export default function Index() {
                                 buttonText="Personalizar"
                               />
                             ) : (
-                              <div key={subsection.category.id} className="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-6">
+                              <div key={subsection.category.id} className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-6">
                                 {subsection.products.map((product) => (
                                   <VirtualStoreProductCard 
                                     key={product.id} 
@@ -1531,7 +1534,7 @@ export default function Index() {
                     }
 
                     return (
-                      <div className="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-6">
+                      <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-6">
                         {allCestaProducts.map((product) => (
                           <VirtualStoreProductCard 
                             key={product.id} 
