@@ -108,7 +108,7 @@ const VirtualStoreProductCard = ({
 
       <div className="pt-2 sm:pt-3 pb-0.5 sm:pb-1 flex flex-col flex-grow text-neutral-900">
         <Link to={`/product/${product.id}`}>
-          <h3 className="font-sans font-bold text-[11px] sm:text-[13px] text-neutral-900 line-clamp-2 leading-tight mb-1 group-hover:text-[#8B233C] transition-colors">
+          <h3 className="font-sans font-bold text-[11px] sm:text-[13px] text-neutral-900 line-clamp-2 leading-tight mb-1 group-hover:text-[#000000] transition-colors">
             {product.name}
           </h3>
         </Link>
@@ -214,14 +214,14 @@ const CategoryCarouselRow = ({
           <button
             onClick={() => scroll("left")}
             aria-label="Rolar para esquerda"
-            className="h-8 w-8 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#8B233C] hover:border-[#8B233C] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
+            className="h-8 w-8 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#000000] hover:border-[#000000] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
           >
             <ChevronLeft size={16} />
           </button>
           <button
             onClick={() => scroll("right")}
             aria-label="Rolar para direita"
-            className="h-8 w-8 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#8B233C] hover:border-[#8B233C] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
+            className="h-8 w-8 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#000000] hover:border-[#000000] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
           >
             <ChevronRight size={16} />
           </button>
@@ -254,7 +254,7 @@ const CategoryCarouselRow = ({
       {/* Dica de rolagem sutil no smartphone */}
       <div className="sm:hidden mt-2 flex items-center justify-end gap-1 text-[10px] text-neutral-400 font-medium">
         <span>Arraste para ver mais</span>
-        <ArrowRight size={11} className="text-[#8B233C]" />
+        <ArrowRight size={11} className="text-[#000000]" />
       </div>
     </div>
   );
@@ -749,7 +749,7 @@ export default function Index() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FBF7EE] text-[#1F1A17] font-sans selection:bg-[#8B233C] selection:text-white relative">
+    <div className="min-h-screen bg-[#FBF7EE] text-[#1F1A17] font-sans selection:bg-[#000000] selection:text-white relative">
       
       {/* NEVE NATALINA GLOBAL (DESATIVADA TEMPORARIAMENTE) */}
       {/* <GlobalSnowEffect /> */}
@@ -813,14 +813,14 @@ export default function Index() {
               <button
                 onClick={() => setMenuOpen(true)}
                 aria-label="Abrir Menu de Coleções"
-                className="p-2 -ml-2 text-neutral-800 hover:text-[#8B233C] hover:bg-[#F2ECE1] rounded-lg transition-colors focus:outline-none"
+                className="p-2 -ml-2 text-neutral-800 hover:text-[#000000] hover:bg-[#F2ECE1] rounded-lg transition-colors focus:outline-none"
               >
                 <MenuIcon size={22} strokeWidth={1.75} />
               </button>
               
               <button 
                 onClick={() => scrollTo("categorias")}
-                className="hidden lg:flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-neutral-800 hover:text-[#8B233C] hover:bg-[#F2ECE1] px-2.5 py-1.5 rounded-lg transition-colors cursor-pointer"
+                className="hidden lg:flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-neutral-800 hover:text-[#000000] hover:bg-[#F2ECE1] px-2.5 py-1.5 rounded-lg transition-colors cursor-pointer"
               >
                 <span>Catálogo</span>
                 <span className="text-[10px]">⌄</span>
@@ -828,9 +828,9 @@ export default function Index() {
 
               <button 
                 onClick={() => scrollTo("corporativo")}
-                className="hidden md:flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-neutral-800 hover:text-[#8B233C] hover:bg-[#F2ECE1] px-2.5 py-1.5 rounded-lg transition-colors cursor-pointer"
+                className="hidden md:flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-neutral-800 hover:text-[#000000] hover:bg-[#F2ECE1] px-2.5 py-1.5 rounded-lg transition-colors cursor-pointer"
               >
-                <Briefcase size={13} className="text-[#8B233C] shrink-0" />
+                <Briefcase size={13} className="text-[#000000] shrink-0" />
                 <span>Corporativo</span>
               </button>
             </div>
@@ -852,7 +852,7 @@ export default function Index() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram @virtualstore_3"
-                className="h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center rounded-xl border border-[#EADFCF] bg-[#FBF7EE] text-neutral-800 hover:text-[#8B233C] hover:bg-[#F2ECE1] transition-all shadow-2xs shrink-0 focus:outline-none"
+                className="h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center rounded-xl border border-[#EADFCF] bg-[#FBF7EE] text-neutral-800 hover:text-[#000000] hover:bg-[#F2ECE1] transition-all shadow-2xs shrink-0 focus:outline-none"
               >
                 <Instagram size={19} strokeWidth={1.8} />
               </a>
@@ -862,7 +862,7 @@ export default function Index() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Atendimento pelo WhatsApp"
-                className="hidden sm:inline-flex items-center gap-1.5 h-10 px-3.5 rounded-xl bg-[#F2ECE1] hover:bg-[#EADFCF] text-neutral-800 hover:text-[#8B233C] border border-[#EADFCF] transition-all text-xs font-semibold tracking-wide uppercase focus:outline-none shrink-0"
+                className="hidden sm:inline-flex items-center gap-1.5 h-10 px-3.5 rounded-xl bg-[#F2ECE1] hover:bg-[#EADFCF] text-neutral-800 hover:text-[#000000] border border-[#EADFCF] transition-all text-xs font-semibold tracking-wide uppercase focus:outline-none shrink-0"
               >
                 <WhatsAppIcon size={14} className="shrink-0" />
                 <span>(83) 99303-2780</span>
@@ -877,7 +877,7 @@ export default function Index() {
                 <ShoppingBag size={19} strokeWidth={1.8} />
                 <span className="hidden md:inline text-xs font-semibold uppercase tracking-wider">Sacola</span>
                 {totalItems > 0 && (
-                  <span className="bg-[#8B233C] text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full shadow-sm">
+                  <span className="bg-[#000000] text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full shadow-sm">
                     {totalItems}
                   </span>
                 )}
@@ -1028,7 +1028,7 @@ export default function Index() {
                     setMenuOpen(false);
                     scrollTo("destaques");
                   }}
-                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#8B233C] transition-colors"
+                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#000000] transition-colors"
                 >
                   ⭐ Produtos em Destaque
                 </button>
@@ -1039,7 +1039,7 @@ export default function Index() {
                     setActiveCategorySlug("all");
                     scrollTo("categorias");
                   }}
-                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#8B233C] transition-colors"
+                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#000000] transition-colors"
                 >
                   🎁 Catálogo Completo
                 </button>
@@ -1050,19 +1050,19 @@ export default function Index() {
                     setMenuOpen(false);
                     scrollTo("corporativo");
                   }}
-                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-[#8B233C] bg-[#8B233C]/5 hover:bg-[#8B233C]/10 border border-[#8B233C]/20 transition-all flex items-center justify-between"
+                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-[#000000] bg-[#000000]/5 hover:bg-[#000000]/10 border border-[#000000]/20 transition-all flex items-center justify-between"
                 >
                   <span className="flex items-center gap-2">
-                    <Briefcase size={15} className="text-[#8B233C] shrink-0" />
+                    <Briefcase size={15} className="text-[#000000] shrink-0" />
                     <span>Corporativo</span>
                   </span>
-                  <span className="text-[9.5px] font-semibold text-[#8B233C] bg-white px-2 py-0.5 rounded-full border border-[#8B233C]/20 uppercase tracking-widest">
+                  <span className="text-[9.5px] font-semibold text-[#000000] bg-white px-2 py-0.5 rounded-full border border-[#000000]/20 uppercase tracking-widest">
                     Empresas
                   </span>
                 </button>
 
                 <div className="pt-3 pb-1 px-4">
-                  <span className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#8B233C]">
+                  <span className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#000000]">
                     Categorias
                   </span>
                 </div>
@@ -1075,7 +1075,7 @@ export default function Index() {
                       setActiveCategorySlug(cat.slug);
                       scrollTo("categorias");
                     }}
-                    className="w-full text-left px-4 py-2.5 rounded-lg text-xs font-medium text-neutral-700 hover:bg-neutral-100 hover:text-[#8B233C] transition-colors"
+                    className="w-full text-left px-4 py-2.5 rounded-lg text-xs font-medium text-neutral-700 hover:bg-neutral-100 hover:text-[#000000] transition-colors"
                   >
                     {cat.name}
                   </button>
@@ -1086,9 +1086,9 @@ export default function Index() {
                     setMenuOpen(false);
                     scrollTo("corporativo");
                   }}
-                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#8B233C] transition-colors mt-2 border-t border-neutral-200 flex items-center gap-2"
+                  className="w-full text-left px-4 py-3 rounded-xl text-xs font-bold tracking-wider uppercase text-neutral-800 hover:bg-neutral-100 hover:text-[#000000] transition-colors mt-2 border-t border-neutral-200 flex items-center gap-2"
                 >
-                  <Briefcase size={15} className="text-[#8B233C] shrink-0" />
+                  <Briefcase size={15} className="text-[#000000] shrink-0" />
                   <span>Para Empresas & Equipes</span>
                 </button>
               </nav>
@@ -1110,9 +1110,9 @@ export default function Index() {
                     setMenuOpen(false);
                     scrollTo("corporativo");
                   }}
-                  className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#8B233C]/10 hover:bg-[#8B233C]/20 border border-[#8B233C]/30 text-[#8B233C] text-xs font-bold uppercase tracking-wider transition-all cursor-pointer"
+                  className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#000000]/10 hover:bg-[#000000]/20 border border-[#000000]/30 text-[#000000] text-xs font-bold uppercase tracking-wider transition-all cursor-pointer"
                 >
-                  <Briefcase size={15} className="text-[#8B233C] shrink-0" />
+                  <Briefcase size={15} className="text-[#000000] shrink-0" />
                   <span>Atendimento Corporativo</span>
                 </button>
                 
@@ -1120,7 +1120,7 @@ export default function Index() {
                   href="https://instagram.com/virtualstore_3"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 text-xs text-neutral-600 hover:text-[#8B233C] transition-colors pt-1 font-medium"
+                  className="flex items-center justify-center gap-2 text-xs text-neutral-600 hover:text-[#000000] transition-colors pt-1 font-medium"
                 >
                   <Instagram size={15} />
                   <span>@virtualstore_3</span>
@@ -1163,14 +1163,14 @@ export default function Index() {
                     <button
                       onClick={() => scrollFeatured("left")}
                       aria-label="Rolar destaques para esquerda"
-                      className="h-10 w-10 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#8B233C] hover:border-[#8B233C] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
+                      className="h-10 w-10 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#000000] hover:border-[#000000] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
                     >
                       <ChevronLeft size={18} />
                     </button>
                     <button
                       onClick={() => scrollFeatured("right")}
                       aria-label="Rolar destaques para direita"
-                      className="h-10 w-10 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#8B233C] hover:border-[#8B233C] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
+                      className="h-10 w-10 rounded-full bg-white border border-[#EADFCF] text-neutral-700 hover:text-[#000000] hover:border-[#000000] hover:bg-[#FAF7F2] flex items-center justify-center transition-all shadow-xs cursor-pointer active:scale-95"
                     >
                       <ChevronRight size={18} />
                     </button>
@@ -1204,7 +1204,7 @@ export default function Index() {
               {/* Dica de rolagem sutil no celular */}
               <div className="sm:hidden mt-3 flex items-center justify-center gap-1.5 text-[11px] text-neutral-500 font-medium">
                 <span>Deslize para ver mais destaques</span>
-                <ArrowRight size={12} className="text-[#8B233C]" />
+                <ArrowRight size={12} className="text-[#000000]" />
               </div>
 
             </div>
@@ -1221,7 +1221,7 @@ export default function Index() {
           className="relative bg-[#FAF6F0] border-b border-[#EADFCF] py-12 sm:py-16 px-4 sm:px-6 overflow-hidden scroll-mt-20"
         >
           {/* Efeitos de iluminação sutil e acolhedora natalina */}
-          <div className="absolute top-0 right-0 w-96 h-96 bg-[#8B233C]/8 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+          <div className="absolute top-0 right-0 w-96 h-96 bg-[#000000]/8 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#D6BC85]/15 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl h-80 bg-white/40 rounded-full blur-2xl pointer-events-none" />
 
@@ -1229,10 +1229,10 @@ export default function Index() {
             
             {/* Título Oficial: Padrão Tipográfico NATIVO da Virtual Store (Poppins 800 + eyebrow-vs) */}
             <div className="mb-8 sm:mb-10 text-center max-w-xl mx-auto px-2">
-              <span className="eyebrow-vs block mb-1.5 text-[#8B233C] flex items-center justify-center gap-1.5">
-                <Sparkles size={14} className="text-[#8B233C]" />
+              <span className="eyebrow-vs block mb-1.5 text-[#000000] flex items-center justify-center gap-1.5">
+                <Sparkles size={14} className="text-[#000000]" />
                 <span>EDIÇÃO LIMITADA</span>
-                <Sparkles size={14} className="text-[#8B233C]" />
+                <Sparkles size={14} className="text-[#000000]" />
               </span>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-neutral-900 uppercase tracking-tight font-sans">
                 Coleção de Natal
@@ -1256,7 +1256,7 @@ export default function Index() {
                     <div className="flex-1 flex flex-col justify-between pr-1 sm:pr-2">
                       <div>
                         <Link to={`/product/${product.id}`}>
-                          <h3 className="font-sans font-bold text-sm sm:text-base text-neutral-900 group-hover:text-[#8B233C] transition-colors leading-snug">
+                          <h3 className="font-sans font-bold text-sm sm:text-base text-neutral-900 group-hover:text-[#000000] transition-colors leading-snug">
                             {product.name}
                           </h3>
                         </Link>
@@ -1285,12 +1285,12 @@ export default function Index() {
                               <span className="text-xs text-neutral-400 line-through font-sans">
                                 {product.price}
                               </span>
-                              <span className="text-base sm:text-lg font-extrabold text-[#8B233C] tracking-tight">
+                              <span className="text-base sm:text-lg font-extrabold text-[#000000] tracking-tight">
                                 {product.promoPrice}
                               </span>
                             </>
                           ) : (
-                            <span className="text-base sm:text-lg font-extrabold text-[#8B233C] tracking-tight">
+                            <span className="text-base sm:text-lg font-extrabold text-[#000000] tracking-tight">
                               {product.price}
                             </span>
                           )}
@@ -1304,7 +1304,7 @@ export default function Index() {
                         <div className="pt-2.5">
                           <Link
                             to={`/product/${product.id}`}
-                            className="inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg bg-[#8B233C] hover:bg-[#A32A47] text-white text-xs font-bold font-sans tracking-wide shadow-sm hover:shadow transition-all active:scale-[0.98] w-fit"
+                            className="inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg bg-[#000000] hover:bg-[#A32A47] text-white text-xs font-bold font-sans tracking-wide shadow-sm hover:shadow transition-all active:scale-[0.98] w-fit"
                           >
                             <span>Personalizar</span>
                             <ArrowRight size={13} className="text-white transition-transform group-hover:translate-x-0.5" />
@@ -1361,13 +1361,13 @@ export default function Index() {
               
               {/* Identificação Elegante: ESCOLHAS ESPECIAIS com linha ornamental minimalista */}
               <div className="inline-flex items-center justify-center gap-3 sm:gap-4 mb-3 sm:mb-3.5">
-                <span className="h-px w-6 sm:w-10 bg-gradient-to-r from-transparent to-[#8B233C]/60" />
-                <span className="inline-flex items-center gap-1.5 text-[10.5px] sm:text-xs font-extrabold tracking-[0.26em] uppercase text-[#8B233C]">
-                  <Sparkles size={13} className="text-[#8B233C] shrink-0" />
+                <span className="h-px w-6 sm:w-10 bg-gradient-to-r from-transparent to-[#000000]/60" />
+                <span className="inline-flex items-center gap-1.5 text-[10.5px] sm:text-xs font-extrabold tracking-[0.26em] uppercase text-[#000000]">
+                  <Sparkles size={13} className="text-[#000000] shrink-0" />
                   <span>ESCOLHAS ESPECIAIS</span>
-                  <Sparkles size={13} className="text-[#8B233C] shrink-0" />
+                  <Sparkles size={13} className="text-[#000000] shrink-0" />
                 </span>
-                <span className="h-px w-6 sm:w-10 bg-gradient-to-l from-transparent to-[#8B233C]/60" />
+                <span className="h-px w-6 sm:w-10 bg-gradient-to-l from-transparent to-[#000000]/60" />
               </div>
 
               {/* Título Principal Imponente de Boutique */}
@@ -1396,7 +1396,7 @@ export default function Index() {
                   onClick={() => setActiveCategorySlug(cat.slug)}
                   className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition-all border shrink-0 ${
                     activeCategorySlug === cat.slug
-                      ? "bg-[#8B233C] text-white border-[#8B233C] shadow-md scale-[1.02]"
+                      ? "bg-[#000000] text-white border-[#000000] shadow-md scale-[1.02]"
                       : "bg-white text-neutral-700 hover:bg-neutral-50 border-[#EADFCF]"
                   }`}
                 >
@@ -1409,7 +1409,7 @@ export default function Index() {
                 onClick={() => setActiveCategorySlug("all")}
                 className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition-all border shrink-0 ${
                   activeCategorySlug === "all"
-                    ? "bg-[#8B233C] text-white border-[#8B233C] shadow-md scale-[1.02]"
+                    ? "bg-[#000000] text-white border-[#000000] shadow-md scale-[1.02]"
                     : "bg-white text-neutral-700 hover:bg-neutral-50 border-[#EADFCF]"
                 }`}
               >
@@ -1426,7 +1426,7 @@ export default function Index() {
                   placeholder="Buscar presentes no catálogo..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-white border border-[#EADFCF] rounded-full py-2.5 pl-4 pr-10 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#8B233C] shadow-xs"
+                  className="w-full bg-white border border-[#EADFCF] rounded-full py-2.5 pl-4 pr-10 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#000000] shadow-xs"
                 />
                 <Search size={16} className="absolute right-3.5 top-3 text-neutral-400 pointer-events-none" />
               </div>
@@ -1437,7 +1437,7 @@ export default function Index() {
                   <span>
                     Exibindo <strong className="text-neutral-900 font-bold">{totalCatalogVisibleProducts}</strong> presentes
                     {activeCategorySlug !== "all" && (
-                      <> na categoria <strong className="text-[#8B233C] font-bold">
+                      <> na categoria <strong className="text-[#000000] font-bold">
                         {activeMainCategoriesWithProducts.find(c => c.slug === activeCategorySlug)?.name || 
                          (activeCategorySlug === "cestas" ? "Cestas" : activeCategorySlug)}
                       </strong></>
@@ -1449,7 +1449,7 @@ export default function Index() {
                         setActiveCategorySlug("all");
                         setSearchQuery("");
                       }}
-                      className="text-[#8B233C] underline hover:text-[#A32A47] font-semibold ml-1 cursor-pointer"
+                      className="text-[#000000] underline hover:text-[#A32A47] font-semibold ml-1 cursor-pointer"
                     >
                       (Ver todos)
                     </button>
@@ -1462,7 +1462,7 @@ export default function Index() {
                     id="catalog-sort"
                     value={catalogSort}
                     onChange={(e) => setCatalogSort(e.target.value as any)}
-                    className="bg-white border border-[#EADFCF] text-neutral-900 px-3 py-1.5 rounded-lg text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#8B233C] cursor-pointer"
+                    className="bg-white border border-[#EADFCF] text-neutral-900 px-3 py-1.5 rounded-lg text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#000000] cursor-pointer"
                   >
                     <option value="featured">Recomendados</option>
                     <option value="low">Menor preço</option>
@@ -1596,7 +1596,7 @@ export default function Index() {
                       setActiveCategorySlug("all");
                       setSearchQuery("");
                     }}
-                    className="px-5 py-2.5 rounded-xl bg-[#8B233C] hover:bg-[#A32A47] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
+                    className="px-5 py-2.5 rounded-xl bg-[#000000] hover:bg-[#A32A47] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
                   >
                     Ver todas as categorias
                   </button>
@@ -1619,7 +1619,7 @@ export default function Index() {
           <span id="empresas" className="sr-only" aria-hidden="true" />
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
-              <span className="eyebrow-vs block mb-2 text-[#8B233C]">CORPORATIVO & EVENTOS</span>
+              <span className="eyebrow-vs block mb-2 text-[#000000]">CORPORATIVO & EVENTOS</span>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-neutral-900 uppercase tracking-tight mb-4">
                 Reconhecer também <br />
                 é presentear.
@@ -1646,7 +1646,7 @@ export default function Index() {
               <span className="text-xl font-bold text-neutral-900 block mb-2">
                 Atendimento Corporativo Personalizado
               </span>
-              <p className="text-xs text-[#8B233C] mb-6 font-semibold">
+              <p className="text-xs text-[#000000] mb-6 font-semibold">
                 Atendemos pedidos corporativos com personalização completa e pontualidade.
               </p>
               <div className="grid grid-cols-2 gap-3 text-left text-xs">
@@ -1668,30 +1668,30 @@ export default function Index() {
         {/* ─────────────────────────────────────────────────────────────────── */}
         <section className="bg-[#FBF7EE] border-t border-[#EADFCF] py-16 sm:py-24 px-6 sm:px-12">
           <div className="max-w-7xl mx-auto">
-            <span className="eyebrow-vs block mb-2 text-[#8B233C]">PASSO A PASSO</span>
+            <span className="eyebrow-vs block mb-2 text-[#000000]">PASSO A PASSO</span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-neutral-900 uppercase tracking-tight mb-12">
               Escolha. Personalize. Celebre.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="border-t-2 border-[#8B233C] pt-6">
-                <span className="text-3xl font-black text-[#8B233C] block mb-2">01</span>
+              <div className="border-t-2 border-[#000000] pt-6">
+                <span className="text-3xl font-black text-[#000000] block mb-2">01</span>
                 <h3 className="text-lg font-bold text-neutral-900 mb-2">Encontre seu presente</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-light">
                   Navegue pelo catálogo e escolha a cesta, quadro ou kit que melhor representa o seu sentimento.
                 </p>
               </div>
 
-              <div className="border-t-2 border-[#8B233C] pt-6">
-                <span className="text-3xl font-black text-[#8B233C] block mb-2">02</span>
+              <div className="border-t-2 border-[#000000] pt-6">
+                <span className="text-3xl font-black text-[#000000] block mb-2">02</span>
                 <h3 className="text-lg font-bold text-neutral-900 mb-2">Personalize os detalhes</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-light">
                   Envie sua foto, escolha as frases e adicione itens extras. Nós conferimos tudo com você no WhatsApp.
                 </p>
               </div>
 
-              <div className="border-t-2 border-[#8B233C] pt-6">
-                <span className="text-3xl font-black text-[#8B233C] block mb-2">03</span>
+              <div className="border-t-2 border-[#000000] pt-6">
+                <span className="text-3xl font-black text-[#000000] block mb-2">03</span>
                 <h3 className="text-lg font-bold text-neutral-900 mb-2">Entrega com todo cuidado</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-light">
                   Entregamos no endereço e horário combinados em Santa Rita, João Pessoa e Região.
@@ -1776,7 +1776,7 @@ export default function Index() {
       <div className="fixed bottom-0 left-0 right-0 z-40 bg-[#FBF7EE]/95 backdrop-blur-md border-t border-[#EADFCF] py-2 px-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] sm:hidden grid grid-cols-5 gap-1 text-neutral-700">
         <button
           onClick={() => scrollTo("top")}
-          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-900 py-1 cursor-pointer font-semibold hover:text-[#8B233C]"
+          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-900 py-1 cursor-pointer font-semibold hover:text-[#000000]"
         >
           <Gift size={17} strokeWidth={1.8} />
           <span>Início</span>
@@ -1784,7 +1784,7 @@ export default function Index() {
 
         <button
           onClick={() => scrollTo("destaques")}
-          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 cursor-pointer hover:text-[#8B233C]"
+          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 cursor-pointer hover:text-[#000000]"
         >
           <Sparkles size={17} strokeWidth={1.8} />
           <span>Destaques</span>
@@ -1792,7 +1792,7 @@ export default function Index() {
 
         <button
           onClick={() => scrollTo("categorias")}
-          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 cursor-pointer hover:text-[#8B233C]"
+          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 cursor-pointer hover:text-[#000000]"
         >
           <Search size={17} strokeWidth={1.8} />
           <span>Catálogo</span>
@@ -1802,7 +1802,7 @@ export default function Index() {
           href="https://wa.me/5583993032780?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20para%20presentes%20da%20Virtual%20Store."
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 hover:text-[#8B233C]"
+          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-600 py-1 hover:text-[#000000]"
         >
           <WhatsAppIcon size={17} className="text-[#25D366]" />
           <span>Contato</span>
@@ -1810,12 +1810,12 @@ export default function Index() {
 
         <button
           onClick={() => setIsCartOpen(true)}
-          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-900 py-1 relative cursor-pointer font-semibold hover:text-[#8B233C]"
+          className="flex flex-col items-center justify-center gap-1 text-[10px] text-neutral-900 py-1 relative cursor-pointer font-semibold hover:text-[#000000]"
         >
           <ShoppingBag size={17} strokeWidth={1.8} />
           <span>Sacola</span>
           {totalItems > 0 && (
-            <span className="absolute top-0.5 right-3 w-4 h-4 rounded-full bg-[#8B233C] text-white text-[9px] flex items-center justify-center font-bold">
+            <span className="absolute top-0.5 right-3 w-4 h-4 rounded-full bg-[#000000] text-white text-[9px] flex items-center justify-center font-bold">
               {totalItems}
             </span>
           )}

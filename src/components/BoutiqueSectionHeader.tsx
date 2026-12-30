@@ -40,13 +40,13 @@ export function BoutiqueSectionHeader({
         {/* 1. Eyebrow com Ícone Decorativo Delicado */}
         {eyebrow && (
           <span
-            className={`eyebrow-vs inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-extrabold tracking-[0.22em] text-[#8B233C] uppercase mb-1.5 ${
+            className={`eyebrow-vs inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-extrabold tracking-[0.22em] text-black uppercase mb-1.5 ${
               isCenter ? "justify-center" : "justify-start"
             }`}
           >
-            {Icon && <Icon size={12} className="text-[#8B233C] shrink-0" />}
+            {Icon && <Icon size={12} className="text-black shrink-0" />}
             <span>{eyebrow}</span>
-            {isCenter && Icon && <Icon size={12} className="text-[#8B233C] shrink-0" />}
+            {isCenter && Icon && <Icon size={12} className="text-black shrink-0" />}
           </span>
         )}
 
