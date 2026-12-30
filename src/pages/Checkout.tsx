@@ -98,10 +98,10 @@ export default function Checkout() {
   if (items.length === 0) {
     return (
       <div className="min-h-screen bg-[#FBF7EE] text-neutral-900 flex flex-col items-center justify-center p-6 text-center">
-        <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-5 text-[#8B233C] shadow-md border border-[#EADFCF]">
+        <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-5 text-[#000000] shadow-md border border-[#EADFCF]">
           <ShoppingBag className="w-9 h-9" strokeWidth={1.5} />
         </div>
-        <span className="text-xs uppercase tracking-[0.25em] text-[#8B233C] font-semibold mb-2">
+        <span className="text-xs uppercase tracking-[0.25em] text-[#000000] font-semibold mb-2">
           Sua Sacola
         </span>
         <h1 className="text-2xl sm:text-3xl font-serif font-bold text-neutral-900 mb-2">
@@ -112,7 +112,7 @@ export default function Checkout() {
         </p>
         <Link 
           to="/"
-          className="px-8 py-3.5 rounded-full bg-[#8B233C] hover:bg-[#6F1E31] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-md hover:scale-[1.02]"
+          className="px-8 py-3.5 rounded-full bg-[#000000] hover:bg-[#000000] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-md hover:scale-[1.02]"
         >
           Explorar Catálogo
         </Link>
@@ -128,7 +128,7 @@ export default function Checkout() {
         <div className="max-w-3xl mx-auto flex items-center justify-between">
           <button 
             onClick={() => navigate(-1)}
-            className="p-2 -ml-2 rounded-full text-neutral-900 hover:text-[#8B233C] hover:bg-neutral-100 transition-colors flex items-center gap-1.5 text-xs font-medium"
+            className="p-2 -ml-2 rounded-full text-neutral-900 hover:text-[#000000] hover:bg-neutral-100 transition-colors flex items-center gap-1.5 text-xs font-medium"
             aria-label="Voltar"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -151,8 +151,8 @@ export default function Checkout() {
         
         {/* Cabeçalho Editorial */}
         <div className="text-left space-y-2 border-b border-[#EADFCF] pb-6">
-          <span className="text-xs uppercase tracking-[0.25em] text-[#8B233C] font-bold flex items-center gap-1.5">
-            <Sparkles size={13} className="text-[#8B233C]" />
+          <span className="text-xs uppercase tracking-[0.25em] text-[#000000] font-bold flex items-center gap-1.5">
+            <Sparkles size={13} className="text-[#000000]" />
             <span>Confira seu pedido</span>
           </span>
           <h1 className="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">

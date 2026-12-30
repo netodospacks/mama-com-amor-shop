@@ -763,7 +763,7 @@ export default function Index() {
         <div 
           role="region"
           aria-label="Aviso institucional"
-          className="relative bg-[#1F060E] border-b border-[#D6BC85]/30 py-1.5 sm:py-2 overflow-hidden w-full shadow-inner"
+          className="relative bg-[#000000] border-b border-[#D6BC85]/30 py-1.5 sm:py-2 overflow-hidden w-full shadow-inner"
         >
           <div className="relative z-20 animate-ticker-marquee flex items-center whitespace-nowrap">
             {/* Lote 1 */}
@@ -1304,7 +1304,7 @@ export default function Index() {
                         <div className="pt-2.5">
                           <Link
                             to={`/product/${product.id}`}
-                            className="inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg bg-[#000000] hover:bg-[#A32A47] text-white text-xs font-bold font-sans tracking-wide shadow-sm hover:shadow transition-all active:scale-[0.98] w-fit"
+                            className="inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg bg-[#000000] hover:bg-[#000000] text-white text-xs font-bold font-sans tracking-wide shadow-sm hover:shadow transition-all active:scale-[0.98] w-fit"
                           >
                             <span>Personalizar</span>
                             <ArrowRight size={13} className="text-white transition-transform group-hover:translate-x-0.5" />
@@ -1449,7 +1449,7 @@ export default function Index() {
                         setActiveCategorySlug("all");
                         setSearchQuery("");
                       }}
-                      className="text-[#000000] underline hover:text-[#A32A47] font-semibold ml-1 cursor-pointer"
+                      className="text-[#000000] underline hover:text-[#000000] font-semibold ml-1 cursor-pointer"
                     >
                       (Ver todos)
                     </button>
@@ -1596,7 +1596,7 @@ export default function Index() {
                       setActiveCategorySlug("all");
                       setSearchQuery("");
                     }}
-                    className="px-5 py-2.5 rounded-xl bg-[#000000] hover:bg-[#A32A47] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
+                    className="px-5 py-2.5 rounded-xl bg-[#000000] hover:bg-[#000000] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
                   >
                     Ver todas as categorias
                   </button>
