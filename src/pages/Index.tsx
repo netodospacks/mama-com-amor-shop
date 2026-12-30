@@ -84,22 +84,22 @@ const VirtualStoreProductCard = ({
         {/* Badges Oficiais da Loja */}
         <div className="absolute left-1.5 top-1.5 sm:left-2.5 sm:top-2.5 flex flex-col gap-0.5 sm:gap-1 z-10 pointer-events-none">
           {product.isBestSeller && (
-            <span className="bg-[#D97706] text-white text-[8px] sm:text-[10px] font-extrabold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm flex items-center gap-0.5 sm:gap-1">
+            <span className="bg-black text-white text-[8px] sm:text-[10px] font-extrabold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm flex items-center gap-0.5 sm:gap-1">
               <span>★</span> Mais Pedido
             </span>
           )}
           {product.isPromo && (
-            <span className="bg-[#8B233C] text-white text-[8px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
+            <span className="bg-white text-black border border-black/15 text-[8px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
               Promoção
             </span>
           )}
           {product.isNew && (
-            <span className="bg-[#173D32] text-white text-[8px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
+            <span className="bg-black text-white text-[8px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
               Novidade
             </span>
           )}
           {!product.isBestSeller && !product.isPromo && !product.isNew && product.isFeatured && (
-            <span className="bg-[#D6BC85] text-[#2D0A14] font-bold text-[8px] sm:text-[10px] px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
+            <span className="bg-white text-black border border-black/15 font-bold text-[8px] sm:text-[10px] px-1.5 sm:px-2 py-0.5 rounded uppercase tracking-[0.1em] sm:tracking-[0.14em] shadow-sm">
               Destaque
             </span>
           )}
@@ -126,12 +126,12 @@ const VirtualStoreProductCard = ({
                 <span className="text-[9px] sm:text-xs text-neutral-400 line-through font-sans">
                   {product.price}
                 </span>
-                <span className="text-xs sm:text-base font-extrabold text-[#8B233C] tracking-tight">
+                <span className="text-xs sm:text-base font-extrabold text-black tracking-tight">
                   {product.promoPrice}
                 </span>
               </>
             ) : (
-              <span className="text-xs sm:text-base font-extrabold text-[#8B233C] tracking-tight">
+              <span className="text-xs sm:text-base font-extrabold text-black tracking-tight">
                 {product.price}
               </span>
             )}
@@ -139,7 +139,7 @@ const VirtualStoreProductCard = ({
 
           <Link
             to={`/product/${product.id}`}
-            className="w-full inline-flex items-center justify-center sm:justify-between py-1.5 sm:py-2.5 px-2 sm:px-3 rounded-lg bg-[#8B233C] hover:bg-[#A32A47] text-white text-[10px] sm:text-[11px] font-sans font-bold tracking-wide transition-all shadow-sm group/btn active:scale-[0.98]"
+            className="w-full inline-flex items-center justify-center sm:justify-between py-1.5 sm:py-2.5 px-2 sm:px-3 rounded-lg bg-black hover:bg-neutral-900 text-white text-[10px] sm:text-[11px] font-sans font-bold tracking-wide transition-all shadow-sm group/btn active:scale-[0.98]"
           >
             <span>{buttonText}</span>
             <ArrowRight size={12} className="hidden sm:inline text-white transition-transform group-hover/btn:translate-x-1 ml-1" />
@@ -924,9 +924,9 @@ export default function Index() {
           <div className="max-w-xl lg:max-w-2xl flex flex-col items-start text-left space-y-3.5 sm:space-y-5">
             
             {/* 1. Estrela Elegante + COLEÇÃO VIRTUAL STORE */}
-            <div className="inline-flex items-center gap-2 text-[#dfc285]">
-              <Star size={16} strokeWidth={1.5} className="text-[#dfc285] fill-none shrink-0" />
-              <span className="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-[#dfc285] drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
+            <div className="inline-flex items-center gap-2 text-white">
+              <Star size={16} strokeWidth={1.5} className="text-white fill-none shrink-0" />
+              <span className="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
                 COLEÇÃO VIRTUAL STORE
               </span>
             </div>
@@ -936,21 +936,21 @@ export default function Index() {
               <span className="block text-[42px] min-[390px]:text-[48px] sm:text-[60px] md:text-[68px] lg:text-[78px] font-normal text-white tracking-tight leading-[0.95]">
                 Presentes
               </span>
-              <span className="block text-[42px] min-[390px]:text-[48px] sm:text-[60px] md:text-[68px] lg:text-[78px] font-normal italic text-[#dfc285] tracking-tight leading-[0.95] mt-1 sm:mt-2">
+              <span className="block text-[42px] min-[390px]:text-[48px] sm:text-[60px] md:text-[68px] lg:text-[78px] font-normal italic text-white tracking-tight leading-[0.95] mt-1 sm:mt-2 drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
                 feitos com amor.
               </span>
             </h1>
 
             {/* 3. Subtítulo Exato Preservado */}
-            <p className="text-[13px] min-[390px]:text-[14px] sm:text-base md:text-lg text-white/90 max-w-[280px] min-[390px]:max-w-[340px] sm:max-w-md font-light leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.95)]">
+            <p className="text-[13px] min-[390px]:text-[14px] sm:text-base md:text-lg text-white max-w-[280px] min-[390px]:max-w-[340px] sm:max-w-md font-light leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.95)]">
               Transformamos sentimentos em presentes inesquecíveis.
             </p>
 
-            {/* 4. Botão de Conversão em Vinho Aveludado (Inspirado na Referência) + WhatsApp + Corporativo */}
+            {/* 4. Botões em Preto e Branco para Alto Contraste */}
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-start justify-start gap-2.5 sm:gap-3 pt-2 w-full sm:w-auto">
               <button 
                 onClick={() => scrollTo("destaques")}
-                className="self-start px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-[#6f1e31] hover:bg-[#83243a] border border-[#99344c]/70 text-white text-xs font-semibold tracking-[0.14em] uppercase flex items-center justify-start gap-2.5 transition-all shadow-[0_8px_24px_rgba(111,30,49,0.45)] hover:scale-[1.02] active:scale-[0.98]"
+                className="self-start px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-black hover:bg-neutral-900 border border-white/30 text-white text-xs font-semibold tracking-[0.14em] uppercase flex items-center justify-start gap-2.5 transition-all shadow-lg hover:scale-[1.02] active:scale-[0.98]"
               >
                 <span>Escolher meu presente</span>
                 <span className="w-5 h-5 rounded bg-white/15 flex items-center justify-center shrink-0">
@@ -959,28 +959,28 @@ export default function Index() {
               </button>
 
               <a
-                href="https://wa.me/5583993032780?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20presente%20da%20Cole%C3%A7%C3%A3o%20de%20Natal%20na%20Virtual%20Store."
+                href="https://wa.me/5583993032780?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20presente%20na%20Virtual%20Store."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="self-start px-5 py-3 sm:py-4 rounded-xl bg-emerald-900/80 hover:bg-[#25D366] border border-emerald-500/40 hover:border-[#25D366] text-white text-xs font-semibold tracking-[0.12em] uppercase inline-flex items-center justify-start gap-2 backdrop-blur-sm transition-all shadow-sm active:scale-[0.98]"
+                className="self-start px-5 py-3 sm:py-4 rounded-xl bg-white hover:bg-neutral-100 border border-black/20 text-black text-xs font-semibold tracking-[0.12em] uppercase inline-flex items-center justify-start gap-2 transition-all shadow-md active:scale-[0.98]"
               >
-                <WhatsAppIcon size={15} className="text-white shrink-0" />
+                <WhatsAppIcon size={15} className="text-black shrink-0" />
                 <span>Pedir no WhatsApp</span>
               </a>
 
-              {/* Botão Corporativo — Posicionado diretamente abaixo do WhatsApp no mobile */}
+              {/* Botão Corporativo */}
               <button
                 onClick={() => scrollTo("corporativo")}
-                className="self-start px-5 py-3 sm:py-4 rounded-xl bg-black/40 hover:bg-black/60 border border-[#dfc285]/70 hover:border-[#dfc285] text-[#dfc285] hover:text-white text-xs font-semibold tracking-[0.14em] uppercase inline-flex items-center justify-start gap-2.5 backdrop-blur-md transition-all shadow-sm hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+                className="self-start px-5 py-3 sm:py-4 rounded-xl bg-black/80 hover:bg-black border border-white/60 text-white text-xs font-semibold tracking-[0.14em] uppercase inline-flex items-center justify-start gap-2.5 backdrop-blur-md transition-all shadow-sm hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
               >
-                <Briefcase size={15} className="text-[#dfc285] shrink-0" />
+                <Briefcase size={15} className="text-white shrink-0" />
                 <span>Corporativo</span>
               </button>
             </div>
 
             {/* 5. Linha Institucional e Região de Entrega */}
-            <div className="pt-2 text-[11px] sm:text-xs text-white/80 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)] flex items-center justify-start gap-1.5 font-light">
-              <MapPin size={13} className="text-[#dfc285] shrink-0" />
+            <div className="pt-2 text-[11px] sm:text-xs text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)] flex items-center justify-start gap-1.5 font-light">
+              <MapPin size={13} className="text-white shrink-0" />
               <span>Presentes personalizados por Larissa Gouveia • Santa Rita, João Pessoa e Região</span>
             </div>
 
